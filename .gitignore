@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tooling / memory dirs
+.oxcode/
+.oxcode-memory/
+.qodo/
+.agents/
+
+# Logs + runtime state
+logs/
+training_log*.txt
+platform_events.sqlite3
+
+# Archives + stray screenshots
+*.zip
+Screenshot*.png
+
+# Frontend build artifacts (built inside the Docker image)
+frontend/dist/
+frontend/node_modules/
+
+# DVC cache is a pure duplicate of data/ — keep the .dvc pointer files only
+.dvc/cache/
+.dvc/tmp/
+
+# TensorFlow wheel is vendored only in local build contexts (see wheels/README.md)
+wheels/*.whl

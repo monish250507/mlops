@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/monis/OneDrive/Documents/Desktop/AGRAV/MLOPS/mlruns/0/96f65549a7794dc3b7f0ae5ed94d6c43/artifacts
+end_time: 1785676609175
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 96f65549a7794dc3b7f0ae5ed94d6c43
+run_name: insurance-brf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785676591875
+status: 3
+tags: []
+user_id: monis

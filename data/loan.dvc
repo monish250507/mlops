@@ -1,0 +1,6 @@
+outs:
+- md5: 41f0da07273d9c54259b309f39021ead.dir
+  size: 1804682
+  nfiles: 1
+  hash: md5
+  path: loan

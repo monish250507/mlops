@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/monis/OneDrive/Documents/Desktop/AGRAV/MLOPS/mlruns/0/5da94a27a23c49d999ce2dfcfe738465/artifacts
+end_time: 1785737536005
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5da94a27a23c49d999ce2dfcfe738465
+run_name: credit_card-xgb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785737448552
+status: 3
+tags: []
+user_id: root

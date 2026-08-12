@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/monis/OneDrive/Documents/Desktop/AGRAV/MLOPS/mlruns/0/22395a0ff6c04d53abc0596ae1f46df5/artifacts
+end_time: 1786422993174
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 22395a0ff6c04d53abc0596ae1f46df5
+run_name: cheque-cnn
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1786421937642
+status: 3
+tags: []
+user_id: root

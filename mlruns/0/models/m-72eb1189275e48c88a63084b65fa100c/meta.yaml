@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/monis/OneDrive/Documents/Desktop/AGRAV/MLOPS/mlruns/0/models/m-72eb1189275e48c88a63084b65fa100c/artifacts
+creation_timestamp: 1786422982614
+experiment_id: '0'
+last_updated_timestamp: 1786422987913
+model_id: m-72eb1189275e48c88a63084b65fa100c
+model_type: ''
+name: model
+source_run_id: 22395a0ff6c04d53abc0596ae1f46df5
+status: 2
+status_message: null

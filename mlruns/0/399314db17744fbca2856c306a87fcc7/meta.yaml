@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/monis/OneDrive/Documents/Desktop/AGRAV/MLOPS/mlruns/0/399314db17744fbca2856c306a87fcc7/artifacts
+end_time: 1785734087538
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 399314db17744fbca2856c306a87fcc7
+run_name: loan-lgbm-calibrated
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785733458202
+status: 3
+tags: []
+user_id: root

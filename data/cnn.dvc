@@ -1,0 +1,6 @@
+outs:
+- md5: 6cf5b7b600e83d08d97dfa5834bfbe2d.dir
+  size: 253099867
+  nfiles: 3241
+  hash: md5
+  path: cnn

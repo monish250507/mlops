@@ -1,0 +1,6 @@
+outs:
+- md5: 70f49294fd0db1549c0f551cc7cf10b0.dir
+  size: 266964
+  nfiles: 1
+  hash: md5
+  path: insurance

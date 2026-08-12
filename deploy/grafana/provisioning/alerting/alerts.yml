@@ -1,0 +1,122 @@
+apiVersion: 1
+
+groups:
+  - orgId: 1
+    name: XENOS Model Alerts
+    folder: XENOS Alerts
+    interval: 1m
+    rules:
+      - uid: xenos_prediction_error_rate
+        title: High prediction error rate
+        condition: B
+        data:
+          - refId: A
+            relativeTimeRange:
+              from: 600
+              to: 0
+            datasourceUid: prometheus
+            model:
+              refId: A
+              expr: sum(rate(predictions_errors_total[5m]))
+              instant: true
+              format: time_series
+          - refId: B
+            datasourceUid: __expr__
+            model:
+              refId: B
+              type: threshold
+              expression: A
+              conditions:
+                - evaluator:
+                    type: gt
+                    params: [0.5]
+                  operator:
+                    type: and
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: Prediction error rate > 0.5/sec for 5 minutes
+      - uid: xenos_prediction_latency
+        title: High p95 prediction latency
+        condition: B
+        data:
+          - refId: A
+            relativeTimeRange:
+              from: 600
+              to: 0
+            datasourceUid: prometheus
+            model:
+              refId: A
+              expr: histogram_quantile(0.95, sum by (le) (rate(prediction_latency_ms_bucket[5m])))
+              instant: true
+              format: time_series
+          - refId: B
+            datasourceUid: __expr__
+            model:
+              refId: B
+              type: threshold
+              expression: A
+              conditions:
+                - evaluator:
+                    type: gt
+                    params: [5000]
+                  operator:
+                    type: and
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: p95 prediction latency above 5000 ms for 10 minutes
+      - uid: xenos_feature_drift
+        title: Feature drift detected (credit_card, insurance, loan)
+        condition: B
+        data:
+          - refId: A
+            relativeTimeRange:
+              from: 600
+              to: 0
+            datasourceUid: prometheus
+            model:
+              refId: A
+              expr: max by (model) (feature_drift_psi > 0.25)
+              instant: true
+              format: time_series
+          - refId: B
+            datasourceUid: __expr__
+            model:
+              refId: B
+              type: math
+              expression: A
+              conditions: []
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: PSI above 0.25 on one or more features
+      - uid: xenos_image_drift
+        title: Image intensity drift detected (cheque CNN)
+        condition: B
+        data:
+          - refId: A
+            relativeTimeRange:
+              from: 600
+              to: 0
+            datasourceUid: prometheus
+            model:
+              refId: A
+              expr: abs(image_drift_zscore) > 2
+              instant: true
+              format: time_series
+          - refId: B
+            datasourceUid: __expr__
+            model:
+              refId: B
+              type: math
+              expression: A
+              conditions: []
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: Recent signature image intensity deviates from the training baseline
